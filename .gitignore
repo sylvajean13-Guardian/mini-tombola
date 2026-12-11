@@ -1,0 +1,39 @@
+# Dépendances Node.js
+node_modules/
+
+# Builds et fichiers générés
+dist/
+build/
+coverage/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Bases de données SQLite locales
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.tmp
+*.bak
